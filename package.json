@@ -1,0 +1,17 @@
+{
+  "name": "shopzone",
+  "version": "1.0.0",
+  "description": "ShopZone - a self-contained ecommerce demo with a JSON file database (no MongoDB required)",
+  "main": "server/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

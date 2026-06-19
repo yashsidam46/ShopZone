@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Electronics",
+    "slug": "electronics",
+    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=400"
+  },
+  {
+    "id": 2,
+    "name": "Audio",
+    "slug": "audio",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+  },
+  {
+    "id": 3,
+    "name": "Wearables",
+    "slug": "wearables",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+  },
+  {
+    "id": 4,
+    "name": "Home Office",
+    "slug": "home-office",
+    "image": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=400"
+  },
+  {
+    "id": 5,
+    "name": "Accessories",
+    "slug": "accessories",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400"
+  }
+]

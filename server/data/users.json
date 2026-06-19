@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@shopzone.com",
+    "passwordHash": "$2a$10$ROX7T29sWyU81108PL3Yj.EMAd9BrXiPZ9pX9.v7lUwyz31Uj3r5C",
+    "role": "admin"
+  }
+]
